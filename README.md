@@ -87,20 +87,34 @@ Let Ri = Rf = 10 KΩ
 **HPF:**
   **CIRCUIT DIAGRAM**
 
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 41 48 (2)" src="https://github.com/user-attachments/assets/93b3f07f-e644-42f4-9b5d-f4a0363552a0" />
 
   **MODEL GRAPH:**
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 41 48 (2)" src="https://github.com/user-attachments/assets/bcb48693-2561-488c-9834-c468529401a4" />
 
 
   **TABULATION:**
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 41 48 (2)" src="https://github.com/user-attachments/assets/e3853f3f-624b-4d92-accf-aa3b2ac12f8f" />
 
   **BPF:**
   **CIRCUIT DIAGRAM**
 
 
+
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 41 47" src="https://github.com/user-attachments/assets/1ec1c30c-31c3-40c4-8964-272d2ce4ce2b" />
+
+
+
+
+
   **MODEL GRAPH:**
 
 
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 41 47" src="https://github.com/user-attachments/assets/b2596516-573d-4757-b115-cdf66ac208a9" />
+
   **TABULATION:**
+
+<img width="572" height="1280" alt="WhatsApp Image 2026-12-09 at 12 41 47" src="https://github.com/user-attachments/assets/82f5f241-e953-46d7-b20f-cc8117b0e75f" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
